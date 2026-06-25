@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+section {
+  padding: 80px 40px;
+}
+
+h1,
+h2,
+h3 {
+  color: white;
+}
+
+p {
+  color: #cbd5e1;
+}

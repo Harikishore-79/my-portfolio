@@ -1,0 +1,44 @@
+.contact {
+  padding: 80px 40px 20px;
+  text-align: center;
+}
+
+
+.contact-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+
+.contact h2 {
+  font-size: 36px;
+}
+
+
+.contact p {
+  font-size: 18px;
+  color: #555;
+}
+
+
+.contact-links {
+  margin-top: 30px;
+}
+
+
+.contact-links a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+}
+
+
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  border-top: 1px solid #ddd;
+}
